@@ -1,0 +1,1 @@
+{"name": "Ты — мой герой", "short_name": "Мой герой", "start_url": "./", "display": "standalone", "theme_color": "#fff5df", "background_color": "#fff5df", "icons": [{"src": "192.png", "sizes": "192x192", "type": "image/png"}, {"src": "512.png", "sizes": "512x512", "type": "image/png"}]}
