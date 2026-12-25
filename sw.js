@@ -1,4 +1,4 @@
-const cache='hero-free-v1-'+self.registration.scope
+const cache='hero-free-v5-'+self.registration.scope
 self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(['./index.html','./192.png','./512.png','./manifest.webmanifest'])).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()))
 self.addEventListener('fetch',e=>{
